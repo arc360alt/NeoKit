@@ -4,6 +4,7 @@ import { SITE_URL } from "@/site/brand";
 export default function sitemap(): MetadataRoute.Sitemap {
 	return [
 		{ url: SITE_URL, changeFrequency: "monthly", priority: 1 },
+		{ url: `${SITE_URL}/download`, changeFrequency: "weekly", priority: 0.8 },
 		{ url: `${SITE_URL}/partners`, changeFrequency: "monthly", priority: 0.6 },
 	];
 }

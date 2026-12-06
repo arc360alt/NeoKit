@@ -19,6 +19,7 @@ const links = [
 	{ label: "Scatter", href: "/#scatter" },
 	{ label: "Why NeoKit", href: "/#why" },
 	{ label: "Open source", href: "/#open-source" },
+	{ label: "Download", href: "/download" },
 	{ label: "Partners", href: "/partners" },
 ];
 

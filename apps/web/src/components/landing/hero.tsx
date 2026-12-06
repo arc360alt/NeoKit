@@ -1,4 +1,7 @@
 import Image from "next/image";
+import Link from "next/link";
+import { Download } from "lucide-react";
+import { Button } from "../ui/button";
 import { PRODUCTS } from "@/site/products";
 import { ProductCard } from "./product-card";
 
@@ -24,6 +27,24 @@ export function Hero() {
 					Edit video and photos, then keep everything in order. All in your
 					browser. Private, free, and no account needed.
 				</p>
+
+				<div className="mt-10 flex flex-wrap justify-center gap-3">
+					<Link href="/download">
+						<Button size="lg" className="h-11">
+							<Download />
+							Download the app
+						</Button>
+					</Link>
+					<Link href="#apps">
+						<Button
+							size="lg"
+							variant="outline"
+							className="bg-background/70 h-11"
+						>
+							Use in browser
+						</Button>
+					</Link>
+				</div>
 			</div>
 
 			<div
