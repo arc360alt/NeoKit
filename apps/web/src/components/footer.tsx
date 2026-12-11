@@ -3,7 +3,7 @@ import Image from "next/image";
 import { FaGithub } from "react-icons/fa6";
 import { DEFAULT_LOGO_URL } from "@/site/brand";
 import { SOCIAL_LINKS } from "@/site/social";
-import { NEOCUT, NEOIMAGE, SCATTER } from "@/site/products";
+import { NEOCUT, NEOIMAGE, NEOTOOL, SCATTER } from "@/site/products";
 
 interface FooterLink {
 	label: string;
@@ -15,12 +15,14 @@ const links: Record<string, FooterLink[]> = {
 		{ label: "NeoCut", href: NEOCUT.url },
 		{ label: "NeoImage", href: NEOIMAGE.url },
 		{ label: "Scatter", href: SCATTER.url },
+		{ label: "NeoTool", href: NEOTOOL.url },
 		{ label: "Other Partners", href: "/partners" },
 	],
 	Source: [
 		{ label: "NeoCut on GitHub", href: NEOCUT.github },
 		{ label: "NeoImage on GitHub", href: NEOIMAGE.github },
 		{ label: "Scatter on GitHub", href: SCATTER.github },
+		{ label: "NeoTool on GitHub", href: NEOTOOL.github },
 		{ label: "OpenCut", href: "https://github.com/OpenCut-app/OpenCut" },
 	],
 };
@@ -43,7 +45,8 @@ export function Footer() {
 						</div>
 						<p className="text-muted-foreground mb-5 text-sm md:text-left">
 							Privacy-first, open source tools for editing video and photos,
-							and keeping everything organised. Right in your browser.
+							recording, converting and keeping everything organised. Right in
+							your browser.
 						</p>
 						<div className="flex justify-start gap-3">
 							<Link

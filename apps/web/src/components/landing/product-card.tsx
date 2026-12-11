@@ -11,6 +11,7 @@ import { cn } from "@/utils/ui";
 import { Handlebars } from "./handlebars";
 import { CropBox } from "./crop-box";
 import { ScatterBoard } from "./scatter-board";
+import { PaletteStrip } from "./palette-strip";
 
 export function ProductCard({ product }: { product: Product }) {
 	const demo = {
@@ -23,6 +24,10 @@ export function ProductCard({ product }: { product: Product }) {
 			hint: "Drag to crop",
 		},
 		scatter: { node: <ScatterBoard />, hint: "Drag the cards around" },
+		neotool: {
+			node: <PaletteStrip />,
+			hint: "Click to shuffle, click a swatch to lock it",
+		},
 	}[product.id];
 
 	return (
@@ -67,7 +72,7 @@ export function ProductCard({ product }: { product: Product }) {
 						backgroundSize: "24px 24px",
 					}}
 				/>
-				{product.id === "scatter" ? (
+				{product.id === "scatter" || product.id === "neotool" ? (
 					demo.node
 				) : (
 					<div className="relative text-3xl font-bold tracking-tighter sm:text-4xl">

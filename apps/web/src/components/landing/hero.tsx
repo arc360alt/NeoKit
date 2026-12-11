@@ -24,8 +24,8 @@ export function Hero() {
 				</h1>
 
 				<p className="text-muted-foreground mx-auto mt-8 max-w-xl text-base font-light tracking-wide sm:text-xl">
-					Edit video and photos, then keep everything in order. All in your
-					browser. Private, free, and no account needed.
+					Edit video and photos, record and convert, then keep everything in
+					order. All in your browser. Private, free, and no account needed.
 				</p>
 
 				<div className="mt-10 flex flex-wrap justify-center gap-3">
@@ -49,7 +49,7 @@ export function Hero() {
 
 			<div
 				id="apps"
-				className="mx-auto mt-14 grid w-full max-w-xl scroll-mt-24 gap-6 text-left lg:max-w-6xl lg:grid-cols-3"
+				className="mx-auto mt-14 grid w-full max-w-xl scroll-mt-24 gap-6 text-left md:max-w-5xl md:grid-cols-2"
 			>
 				{PRODUCTS.map((product) => (
 					<ProductCard key={product.id} product={product} />

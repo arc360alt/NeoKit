@@ -17,6 +17,7 @@ const links = [
 	{ label: "NeoCut", href: "/#neocut" },
 	{ label: "NeoImage", href: "/#neoimage" },
 	{ label: "Scatter", href: "/#scatter" },
+	{ label: "NeoTool", href: "/#neotool" },
 	{ label: "Why NeoKit", href: "/#why" },
 	{ label: "Open source", href: "/#open-source" },
 	{ label: "Download", href: "/download" },

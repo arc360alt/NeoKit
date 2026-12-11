@@ -5,6 +5,7 @@ The landing page for NeoKit, a set of open source creative tools that run in the
 - **NeoCut**, a video editor: https://cut.neokit.org
 - **NeoImage**, a photo editor and design tool: https://image.neokit.org
 - **Scatter**, a freeform corkboard for notes, todos and kanban boards: https://scatter.neokit.org
+- **NeoTool**, a screen recorder, palette maker, file converter and font editor: https://tools.neokit.org
 
 The UI and setup come from NeoCut (a fork of [OpenCut](https://github.com/OpenCut-app/OpenCut)).
 

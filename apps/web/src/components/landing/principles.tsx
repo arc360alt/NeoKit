@@ -35,7 +35,7 @@ export function Principles() {
 						Why NeoKit?
 					</h2>
 					<p className="text-muted-foreground text-lg">
-						Three apps, one set of principles.
+						Four apps, one set of principles.
 					</p>
 				</div>
 				<div className="grid gap-10 md:grid-cols-3">

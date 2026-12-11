@@ -1,5 +1,5 @@
 export type Product = {
-	id: "neocut" | "neoimage" | "scatter";
+	id: "neocut" | "neoimage" | "scatter" | "neotool";
 	name: string;
 	kind: string;
 	url: string;
@@ -51,8 +51,22 @@ export const PRODUCTS: Product[] = [
 			"Scatter notes, todo lists and kanban boards on one draggable canvas, with a local AI assistant that reads your cards and helps you plan.",
 		cta: "Open Scatter",
 	},
+	{
+		id: "neotool",
+		name: "NeoTool",
+		kind: "Creative tools",
+		url: "https://tools.neokit.org",
+		host: "tools.neokit.org",
+		logo: "/logos/products/neotool.svg",
+		github: "https://github.com/arc360alt/NeoTool",
+		tagline: "Small creative tools, all in one place.",
+		description:
+			"A screen recorder, colour palette maker, file converter and font editor. Your files never leave your device.",
+		cta: "Open NeoTool",
+	},
 ];
 
 export const NEOCUT = PRODUCTS[0];
 export const NEOIMAGE = PRODUCTS[1];
 export const SCATTER = PRODUCTS[2];
+export const NEOTOOL = PRODUCTS[3];

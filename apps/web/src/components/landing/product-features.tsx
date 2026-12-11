@@ -21,9 +21,21 @@ import {
 	TimeQuarterPassIcon,
 	VideoReplayIcon,
 	WaveIcon,
+	ColorsIcon,
+	FileSyncIcon,
+	RecordIcon,
+	TextFontIcon,
+	SquareLock02Icon,
+	PuzzleIcon,
 } from "@hugeicons/core-free-icons";
 import { Button } from "../ui/button";
-import { NEOCUT, NEOIMAGE, SCATTER, type Product } from "@/site/products";
+import {
+	NEOCUT,
+	NEOIMAGE,
+	NEOTOOL,
+	SCATTER,
+	type Product,
+} from "@/site/products";
 
 type Feature = {
 	icon: Parameters<typeof HugeiconsIcon>[0]["icon"];
@@ -148,12 +160,52 @@ const SCATTER_FEATURES: Feature[] = [
 	},
 ];
 
+const NEOTOOL_FEATURES: Feature[] = [
+	{
+		icon: RecordIcon,
+		title: "Screen recorder",
+		description:
+			"Record your screen, a window or a tab with a webcam bubble and mic. Trim and download, or send the clip straight to the converter.",
+	},
+	{
+		icon: ColorsIcon,
+		title: "Palette maker",
+		description:
+			"Press Space to generate, lock the colours you like, and check contrast. Export to CSS, Tailwind, JSON, SVG, PNG or .ase.",
+	},
+	{
+		icon: FileSyncIcon,
+		title: "File converter",
+		description:
+			"Batch convert video, audio and images: MP4, WebM, GIF, MP3, WebP, AVIF and more. Presets like Compress for Discord.",
+	},
+	{
+		icon: TextFontIcon,
+		title: "Font tester & editor",
+		description:
+			"Test fonts side by side, then edit glyphs, metrics and kerning. Export OTF, TTF or WOFF.",
+	},
+	{
+		icon: SquareLock02Icon,
+		title: "Nothing leaves your device",
+		description:
+			"No backend, no account and no analytics. Every tool runs in your browser and your files stay with you.",
+	},
+	{
+		icon: PuzzleIcon,
+		title: "Works with the rest of NeoKit",
+		description:
+			"Recordings hand off to the converter, and palettes export as labelled swatches for NeoImage.",
+	},
+];
+
 export function ProductFeatures() {
 	return (
 		<>
 			<ProductSection product={NEOCUT} features={NEOCUT_FEATURES} />
 			<ProductSection product={NEOIMAGE} features={NEOIMAGE_FEATURES} />
 			<ProductSection product={SCATTER} features={SCATTER_FEATURES} />
+			<ProductSection product={NEOTOOL} features={NEOTOOL_FEATURES} />
 		</>
 	);
 }

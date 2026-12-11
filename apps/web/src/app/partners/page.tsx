@@ -23,7 +23,7 @@ export default function PartnersPage() {
 		<BasePage
 			maxWidth="5xl"
 			title="Other Partners"
-			description="More open source projects that sit alongside NeoKit, separate from NeoCut, NeoImage and Scatter."
+			description="More open source projects that sit alongside NeoKit, separate from NeoCut, NeoImage, Scatter and NeoTool."
 		>
 			<div className="flex flex-col gap-8">
 				{PARTNERS.map((partner) =>
@@ -68,7 +68,10 @@ export default function PartnersPage() {
 
 			<p className="text-muted-foreground text-center text-sm">
 				Looking for the main apps?{" "}
-				<Link href="/#apps" className="text-foreground underline underline-offset-4">
+				<Link
+					href="/#apps"
+					className="text-foreground underline underline-offset-4"
+				>
 					Back to NeoKit
 				</Link>
 			</p>
